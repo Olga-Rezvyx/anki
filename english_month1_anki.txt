@@ -1,0 +1,132 @@
+#separator:tab
+#html:false
+#notetype:Basic
+#deck:Английский — Месяц 1
+#columns:Front	Back
+
+hello	привет
+goodbye	пока / до свидания
+please	пожалуйста
+thank you	спасибо
+sorry	извините / прости
+yes	да
+no	нет
+excuse me	простите / позвольте
+help	помощь / помогите
+good	хороший / хорошо
+bad	плохой / плохо
+big	большой
+small	маленький
+new	новый
+nice to meet you	приятно познакомиться
+my name is	меня зовут
+I am	я (есть)
+you are	ты / вы (есть)
+he is	он (есть)
+we are	мы (есть)
+want	хотеть
+need	нуждаться / нужно
+like	нравиться / любить
+love	любить (сильно)
+hate	ненавидеть
+eat	есть / кушать
+drink	пить
+order	заказывать
+pay	платить
+ask	спрашивать / просить
+go	идти / ехать
+come	приходить / приезжать
+work	работать
+live	жить
+speak	говорить / разговаривать
+coffee	кофе
+tea	чай
+juice	сок
+water	вода
+milk	молоко
+menu	меню
+bill	счёт
+tip	чаевые
+receipt	чек
+table	стол
+chair	стул
+waiter	официант (м)
+waitress	официантка (ж)
+hot	горячий
+cold	холодный
+sweet	сладкий
+strong	крепкий
+weak	слабый
+what	что / какой
+where	где / куда
+when	когда
+why	почему
+how	как
+who	кто
+how much	сколько стоит
+how many	сколько (штук)
+Monday	понедельник
+Tuesday	вторник
+Wednesday	среда
+Thursday	четверг
+Friday	пятница
+Saturday	суббота
+Sunday	воскресенье
+January	январь
+February	февраль
+March	март
+April	апрель
+May	май
+June	июнь
+July	июль
+August	август
+September	сентябрь
+October	октябрь
+November	ноябрь
+December	декабрь
+o'clock	ровно (час / два часа)
+half past	половина (half past two = половина третьего)
+quarter past	четверть (quarter past two = 2:15)
+quarter to	без четверти (quarter to three = 2:45)
+on time	вовремя
+delayed	задержан / с опозданием
+went	пошёл / поехал (от go)
+came	пришёл / приехал (от come)
+bought	купил (от buy)
+ate	съел (от eat)
+saw	увидел (от see)
+took	взял (от take)
+said	сказал (от say)
+got	получил / стал (от get)
+had	имел / было (от have)
+made	сделал (от make)
+gave	дал (от give)
+knew	знал (от know)
+worked	работал (от work)
+liked	нравилось (от like)
+ordered	заказал (от order)
+paid	заплатил (от pay)
+arrived	прибыл / приехал
+started	начал
+finished	закончил
+stayed	остался / жил (в отеле)
+Can I have...?	Можно мне...? / Дайте мне, пожалуйста...
+I'd like...	Я бы хотела... (вежливый заказ)
+What do you recommend?	Что вы порекомендуете?
+Is this table free?	Этот столик свободен?
+Could I see the menu?	Можно посмотреть меню?
+The bill, please.	Счёт, пожалуйста.
+Do you take credit cards?	Вы принимаете карты?
+Keep the change.	Сдачи не нужно.
+It was delicious!	Было очень вкусно!
+How much is it?	Сколько это стоит?
+A table for two, please.	Столик на двоих, пожалуйста.
+Nice to meet you!	Приятно познакомиться!
+Where are you from?	Откуда вы?
+How are you?	Как дела?
+I am fine, thank you.	Всё хорошо, спасибо.
+What time is it?	Который час?
+When does boarding start?	Когда начинается посадка?
+Is the flight on time?	Рейс вовремя?
+The flight is delayed.	Рейс задержан.
+How long is the flight?	Сколько лететь?
